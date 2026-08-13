@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "portfolio-client": "file:../.."
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
